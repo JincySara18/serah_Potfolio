@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Serah Joy - Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+</head>
+<body>
+  <div id="particles-js"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <h1>Serah Joy</h1>
+    <ul>
+      <li><a href="https://drive.google.com/drive/folders/1SRSqoQ1aATkTUejT5XM9HuhI8X2eorhj">Resume</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- About Section -->
+  <section class="intro">
+    <div class="bubble-orbit">
+      <div class="bubble-orbit-rotator">
+        <div class="bubble bubble-orbit-1">Hi, I'm <span class="bubble-em">Serah</span></div>
+        <div class="bubble bubble-orbit-2">I am a <span class="bubble-em">Creative technologist</span></div>
+        <div class="bubble bubble-orbit-3">I'm good in <span class="bubble-em">Java & Python</span></div>
+        <div class="bubble bubble-orbit-4">I blend <span class="bubble-em">Code & Design</span></div>
+      </div>
+      <div class="bubble-main">
+       <!-- <span class="bubble-main-text">Hi, I'm Serah!</span> -->
+        <img src="profile.jpg" alt="Serah's Photo" class="profile-pic">
+      </div>
+    </div>
+    <div class="intro-highlight">
+      Now I work across <span class="bubble-em">AR/VR, AI, IoT</span>, and <span class="bubble-em">human-centered design</span>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <h2 class="projects-title">My Works</h2>
+    <div class="projects-list">
+      <!-- Humwell Project -->
+      <div class="project-block">
+        <a href="https://github.com/JincySara18/HumWell" class="project-image-link">
+          <img src="LoanFinderHome.png" alt="Humwell Screenshot" class="project-image" />
+        </a>
+        <div class="project-info">
+          <div class="project-title">Humwell</div>
+          <div class="project-subtitle">Student Wellness app</div>
+          <div class="project-desc">A creative technologist merging code, design, and emerging tech to craft intuitive, future-facing digital experiences. Expanded into AR/VR, AI, IoT, and human-centered design.</div>
+          <div class="project-tags">AI/ML, UI/UX DESIGN</div>
+        </div>
+      </div>
+      <!-- Sign-Bridge Project -->
+      <div class="project-block">
+        <a href="https://signbridge-gsaa.onrender.com" class="project-image-link">
+          <div id="signbridge-slider" class="slider-container">
+            <div class="slider">
+              <div class="slide"><img src="Signbridge1.jpeg" alt="Signbridge1"></div>
+              <div class="slide"><img src="Signbride2.jpeg" alt="Signbridge2"></div>
+              <div class="slide"><img src="Signbride3.jpeg" alt="Signbridge3"></div>
+              <div class="slide"><img src="Signbride5.jpeg" alt="Signbridge5"></div>
+              <div class="slide"><img src="Signbride6.jpeg" alt="Signbridge6"></div>
+            </div>
+            <button class="prev" onclick="moveSlide('signbridge-slider', -1); event.preventDefault();">&#10094;</button>
+            <button class="next" onclick="moveSlide('signbridge-slider', 1); event.preventDefault();">&#10095;</button>
+          </div>
+        </a>
+        <div class="project-info">
+          <div class="project-title">Sign-Bridge</div>
+          <div class="project-subtitle">ASL Sign Language Interpreter</div>
+          <div class="project-desc">An AR sign language interpreter that bridges communication gaps for the hearing impaired using real-time AR overlays.</div>
+          <div class="project-tags">AI/ML, UI/UX DESIGN</div>
+        </div>
+      </div>
+      <!-- Loan Finder Project with Slider -->
+      <div class="project-block">
+        <a href="https://fin-wise-advisor.lovable.app/" class="project-image-link" target="_blank">
+          <div id="loan-finder-slider" class="slider-container">
+            <div class="slider">
+              <div class="slide"><img src="LoanFinderHome.png" alt="Loan Finder Home"></div>
+              <div class="slide"><img src="LoanFinderDetails.png" alt="Loan Finder Details"></div>
+              <div class="slide"><img src="LoanFinderDetailsSubmit.png" alt="Loan Finder Details Submit"></div>
+              <div class="slide"><img src="LoanAnalysis.png" alt="Loan Analysis"></div>
+              <div class="slide"><img src="LenderListing.png" alt="Lender Listing"></div>
+              <div class="slide"><img src="ApplicationSubmission.png" alt="Application Submission"></div>
+            </div>
+            <button class="prev" onclick="moveSlide('loan-finder-slider', -1); event.preventDefault();">&#10094;</button>
+            <button class="next" onclick="moveSlide('loan-finder-slider', 1); event.preventDefault();">&#10095;</button>
+          </div>
+        </a>
+        <div class="project-info">
+          <div class="project-title">Loan Finder</div>
+          <div class="project-subtitle">AI-Powered Loan Recommendation</div>
+          <div class="project-desc">An intelligent platform that analyzes user financial data to recommend the best loan options from various lenders, simplifying the borrowing process.</div>
+          <div class="project-tags">AI/ML, FINTECH, UI/UX DESIGN</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tech Stack -->
+  <section class="tech-stack">
+    <h2 class="tech-title">Tech Stacks</h2>
+    <div class="icons-row">
+      <img src="java.png" alt="JAVA">
+      <img src="js.png" alt="JavaScript">
+      <img src="python.png" alt="Python">
+      <img src="flaskwhite.png" alt="Flask">
+      <img src="androidstudio.png" alt="Android Studio">
+    </div>
+    <div class="icons-row">
+      <img src="postman.png" alt="Postman">
+      <img src="mysql.png" alt="MySQL">
+      <img src="docker.png" alt="Docker">
+      <img src="kubernetes.png" alt="Kubernetes">
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Let's Connect!</h2>
+    <form name="contact" method="POST" data-netlify="true">
+      <input type="email" name="email" placeholder="Enter your email" required />
+      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=jinisarah12345@gmail.com" target="_blank" class="contact-button">Contact me</a>
+    </form>
+   
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>@ 2025 Serah Joy. All rights reserved.</p>
+    <div class="social-icons">
+      <a href="https://www.linkedin.com/in/jincysara/"><img src="linkedin_new.png" alt="LinkedIn" /></a>
+      <a href="https://github.com/JincySara18"><img src="github_new.png" alt="GitHub" /></a>
+    </div>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
